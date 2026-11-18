@@ -23,7 +23,7 @@ Hey! I'm Jason. I spend most of my time working with C#, Unity, mostly building 
 
 I have published a horror game on steam, called Friday night and I'm currently working on my next game.
 
-## 🎮 Featured Project
+##  Featured Project
 
 <div align="center">
 
@@ -42,7 +42,7 @@ A horror experience where you investigate the abandoned mansion where your famil
 
 </div>
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -56,7 +56,7 @@ A horror experience where you investigate the abandoned mansion where your famil
 
 </div>
 
-## 🧪 Things I've Built
+## Things I've Built
 
 | Project | Description |
 |:--|:--|

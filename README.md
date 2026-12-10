@@ -36,7 +36,7 @@ I have published a horror game on steam, called Friday night and I'm currently w
 
 A horror experience where you investigate the abandoned mansion where your family died, use your voice to speak to the spirit and collect evidence about the truth. Keep the camera rolling, no matter what you encounter.
 
-🎙️ Voice recognition · 📹 First-person experience · 👻 Psychological horror
+Voice recognition · First-person experience · Psychological horror
 
 [![Play on Steam](https://img.shields.io/badge/PLAY_NOW-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/3537620/Friday_Night/)
 
@@ -56,17 +56,18 @@ A horror experience where you investigate the abandoned mansion where your famil
 
 </div>
 
-## Things I've Built
+## Selected Projects
 
 | Project | Description |
 |:--|:--|
+| [BattleArena - AI Behavior Tree & Finite State Machine through Behavior Graph](https://github.com/JPriskomatis/BattleArena) | A Unity 6 AI showcase project combining Finite State Machines and Behavior Graphs to create reactive AI agents with visual perception, hearing, state-based decision-making, and combat systems.
+| [Bone To Be Wild](https://github.com/JPriskomatis/Bone-To-Be-Wild) | Sample project using SOLID patterns for Enemy NPCs (State Machine), Strategy Pattern for different weapons, Player gaining Abilities system, Ink! Scripting language for dialogue |
 | [Unity Dialogue System](https://github.com/JPriskomatis/Unity-Dialogue-System) | Dialogue system using ScriptableObjects for dialogue creation, Localization for each sentence and ability to add Scriptable Object events in the start/end of each sentence/conversation. |
 | [Unity Inventory System](https://github.com/JPriskomatis/Unity-Inventory-System) | 3D Minecraft style inventory system with stackable items, max stack size, ability to split and combine stacks and delete them from the inventory, following the MVC approach |
 | [Scriptable Object Event System for Unity](https://github.com/JPriskomatis/Unity-Custom-Scriptable-Object-Architecture) | A decoupled, ScriptableObject-based event system for Unity, featuring a built-in runtime debugger to easily monitor, trace, and manage communication between game systems without direct dependencies. |
-| [Bone To Be Wild](https://github.com/JPriskomatis/Bone-To-Be-Wild) | Sample project using SOLID patterns for Enemy NPCs (State Machine), Strategy Pattern for different weapons, Player gaining Abilities system, Ink! Scripting language for dialogue |
 | [The Tavern Monster Interview](https://github.com/JPriskomatis/The-Tavern-Monster-Interview) | Monster Job Interview is a narrative-driven tavern management game where you interview monsters applying for a place in your tavern. |
 | [GPSBaseTracking](https://github.com/JPriskomatis/GPSBaseTracking) | A small Unity Augmented Reality (AR) project inspired by Pokémon GO. The project combines real-world GPS tracking with Mapbox to create a location-based AR experience. |
-| [Procedural Generation Dungeon](https://github.com/JPriskomatis/Procedural-Generation-Dungeon) | A Unity project exploring procedural generation techniques, implementing algorithms to create dynamic environments, randomized levels, and replayable game worlds. Based on the course at [Gamedevtv](https://gamedev.tv/courses/unity-procedural-generation)|
+
 
 
 **Thanks for stopping by!**

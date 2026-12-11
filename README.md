@@ -32,7 +32,7 @@ I have published a horror game on steam, called Friday night and I'm currently w
 </a>
 <b>Friday Night</b>
 
-**An indie horror game by Priskon.**
+**An indie horror game by Jason Priskomatis.**
 
 A horror experience where you investigate the abandoned mansion where your family died, use your voice to speak to the spirit and collect evidence about the truth. Keep the camera rolling, no matter what you encounter.
 

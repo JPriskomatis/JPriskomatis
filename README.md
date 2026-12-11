@@ -8,10 +8,11 @@
 
 ### `developer.exe` — currently running...
 
-C# Developer · Unity Developer ·
+C# Developer · Unity Developer
 
-[![GitHub](https://img.shields.io/badge/GitHub-JPriskomatis-181717?style=for-the-badge&logo=github)](https://github.com/JPriskomatis)
 [![Steam](https://img.shields.io/badge/Steam-Friday_Night-171a21?style=for-the-badge&logo=steam)](https://store.steampowered.com/app/3537620/Friday_Night/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jason_Priskomatis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jason-priskomatis-746781266/)
+[![Email](https://img.shields.io/badge/Email-JPriskomatis@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:JPriskomatis@gmail.com)
 
 </div>
 

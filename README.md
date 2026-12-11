@@ -60,7 +60,7 @@ Voice recognition · First-person experience · Psychological horror
 
 | Project | Description |
 |:--|:--|
-| [BattleArena - AI Behavior Tree & Finite State Machine through Behavior Graph](https://github.com/JPriskomatis/BattleArena) | A Unity 6 AI showcase project combining Finite State Machines and Behavior Graphs to create reactive AI agents with visual perception, hearing, state-based decision-making, and combat systems.
+| [BattleArena - AI Behavior Tree & Finite State Machine through Behavior Graph](https://github.com/JPriskomatis/BattleArena-Enemy-AI-Showcase) | A Unity 6 AI showcase project combining Finite State Machines and Behavior Graphs to create reactive AI agents with visual perception, hearing, state-based decision-making, and combat systems.
 | [Bone To Be Wild](https://github.com/JPriskomatis/Bone-To-Be-Wild) | Sample project using SOLID patterns for Enemy NPCs (State Machine), Strategy Pattern for different weapons, Player gaining Abilities system, Ink! Scripting language for dialogue |
 | [Unity Dialogue System](https://github.com/JPriskomatis/Unity-Dialogue-System) | Dialogue system using ScriptableObjects for dialogue creation, Localization for each sentence and ability to add Scriptable Object events in the start/end of each sentence/conversation. |
 | [Unity Inventory System](https://github.com/JPriskomatis/Unity-Inventory-System) | 3D Minecraft style inventory system with stackable items, max stack size, ability to split and combine stacks and delete them from the inventory, following the MVC approach |
